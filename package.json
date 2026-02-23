@@ -1,0 +1,19 @@
+{
+  "name": "packet-analyser-nodejs",
+  "version": "1.0.0",
+  "description": "Deep Packet Inspection engine in Node.js TypeScript",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts"
+  },
+  "keywords": ["pcap", "dpi", "network", "packet-inspection"],
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.11.0"
+  }
+}
